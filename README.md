@@ -19,7 +19,7 @@ I collect my Chinese-language essays and research reports in **[Redig](https://g
 
 ## 🎯 Areas of Focus
 
-Risk Management · Fraud Prevention · Finance · Decision Systems · AI Agent
+Risk Management · Fraud Prevention · Finance · AI Agent
 
 ## 💻 Tech Stack
 
