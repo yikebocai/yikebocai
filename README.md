@@ -17,6 +17,10 @@ We also build **[Codel](https://github.com/corintai/Codel)** (Corint Decision La
 
 I collect my Chinese-language essays and research reports in **[Redig](https://github.com/yikebocai/Redig)**. Topics include AI agents, enterprise data governance, payments, and risk management.
 
+## 🎯 Areas of Focus
+
+Risk Management · Fraud Prevention · Payments · Decision Systems · AI Agent Governance
+
 ## 💻 Tech Stack
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
